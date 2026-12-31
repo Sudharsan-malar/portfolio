@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Sudharsan MP, B.Tech Artificial Intelligence and Data Science student.">
+  <title>Sudharsan MP | Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b1020; --panel: #121a2e; --text: #eef2ff; --muted: #a7b1c8;
+      --accent: #72e3c2; --accent2: #8da8ff; --line: rgba(255,255,255,.11);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+      background: radial-gradient(circle at 85% 5%, #1c2b4d 0, transparent 28%), var(--bg);
+      color: var(--text); line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1100px, 90%); margin: auto; }
+    header { position: sticky; top: 0; z-index: 10; background: rgba(11,16,32,.86);
+      backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+    nav { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-weight: 800; letter-spacing: .5px; font-size: 1.1rem; }
+    .brand span { color: var(--accent); }
+    .navlinks { display: flex; gap: 24px; color: var(--muted); font-size: .92rem; }
+    .navlinks a:hover { color: var(--accent); }
+    .hero { min-height: 590px; display: grid; grid-template-columns: 1.35fr .8fr; align-items: center; gap: 50px; padding: 85px 0; }
+    .eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: 2px; font-size: .78rem; font-weight: 700; }
+    h1 { font-size: clamp(2.8rem, 7vw, 5.2rem); line-height: 1.05; letter-spacing: -3px; margin: 17px 0; }
+    h1 span { color: var(--accent); }
+    .hero p { color: var(--muted); max-width: 590px; font-size: 1.08rem; }
+    .actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 30px; }
+    .btn { display: inline-block; padding: 12px 19px; border-radius: 10px; font-weight: 700; border: 1px solid var(--accent); }
+    .btn.primary { background: var(--accent); color: #07131a; }
+    .btn.secondary { color: var(--accent); }
+    .hero-card { padding: 30px; background: linear-gradient(145deg, rgba(114,227,194,.14), rgba(141,168,255,.08));
+      border: 1px solid var(--line); border-radius: 24px; box-shadow: 0 24px 80px rgba(0,0,0,.25); }
+    .monogram { width: 110px; height: 110px; border-radius: 28px; display: grid; place-items: center;
+      background: linear-gradient(135deg, var(--accent), var(--accent2)); color: #081323; font-size: 2.2rem; font-weight: 900; margin-bottom: 24px; }
+    .hero-card h2 { font-size: 1.4rem; margin-bottom: 7px; }
+    .hero-card p { font-size: .95rem; }
+    .mini { display: flex; justify-content: space-between; gap: 15px; border-top: 1px solid var(--line); padding-top: 15px; margin-top: 20px; color: var(--muted); font-size: .88rem; }
+    section { padding: 75px 0; }
+    .section-head { margin-bottom: 28px; }
+    .section-head h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -1px; }
+    .section-head p { color: var(--muted); margin-top: 6px; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card { background: rgba(18,26,46,.85); border: 1px solid var(--line); border-radius: 18px; padding: 25px; }
+    .card h3 { font-size: 1.13rem; margin-bottom: 8px; }
+    .card p, .card li { color: var(--muted); }
+    .tags { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 16px; }
+    .tag { border: 1px solid rgba(114,227,194,.25); background: rgba(114,227,194,.08); color: var(--accent);
+      padding: 6px 11px; border-radius: 999px; font-size: .85rem; }
+    .timeline { border-left: 1px solid var(--line); margin-left: 8px; padding-left: 24px; }
+    .timeline .card { margin-bottom: 16px; position: relative; }
+    .timeline .card:before { content: ""; position: absolute; left: -31px; top: 30px; width: 12px; height: 12px;
+      border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 5px var(--bg); }
+    .date { color: var(--accent); font-size: .82rem; font-weight: 700; margin-bottom: 5px; }
+    .contact { display: flex; align-items: center; justify-content: space-between; gap: 25px; flex-wrap: wrap;
+      background: linear-gradient(120deg, rgba(114,227,194,.13), rgba(141,168,255,.1)); border: 1px solid var(--line);
+      border-radius: 22px; padding: 30px; }
+    .contact p { color: var(--muted); }
+    footer { border-top: 1px solid var(--line); padding: 25px 0; color: var(--muted); font-size: .85rem; text-align: center; }
+    @media (max-width: 760px) {
+      .navlinks { gap: 12px; font-size: .8rem; }
+      .hero { grid-template-columns: 1fr; min-height: auto; padding: 65px 0; gap: 35px; }
+      .hero-card { max-width: 460px; }
+      .grid { grid-template-columns: 1fr; }
+      section { padding: 55px 0; }
+    }
+    @media (max-width: 480px) { .navlinks a:nth-child(2), .navlinks a:nth-child(3) { display: none; } h1 { letter-spacing: -2px; } }
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#home">SUDHARSAN<span>.</span></a>
+    <div class="navlinks">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero" id="home">
+      <div>
+        <div class="eyebrow">B.Tech · Artificial Intelligence &amp; Data Science</div>
+        <h1>Hi, I'm<br><span>Sudharsan MP.</span></h1>
+        <p>I'm an Artificial Intelligence and Data Science student at Velalar College of Engineering and Technology, interested in software development and building useful applications. I enjoy learning new technologies and improving my programming and problem-solving skills.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Explore my work</a>
+          <a class="btn secondary" href="mailto:sudharsansudharsan71114@gmail.com">Contact me</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <div class="monogram">SM</div>
+        <h2>Sudharsan MP</h2>
+        <p>Student · Aspiring Software Developer</p>
+        <div class="mini"><span>College</span><strong>VCET</strong></div>
+        <div class="mini"><span>Graduation</span><strong>2028</strong></div>
+        <div class="mini"><span>Focus</span><strong>Software &amp; AI</strong></div>
+      </aside>
+    </section>
+
+    <section id="about">
+      <div class="section-head"><div class="eyebrow">Get to know me</div><h2>About me</h2></div>
+      <div class="card">
+        <p>I'm currently pursuing a B.Tech in Artificial Intelligence and Data Science at Velalar College of Engineering and Technology. I have hands-on exposure to software development through a 15-day internship at Profina Software Technologies and by developing a food ordering application. I'm eager to apply my knowledge in a professional environment while continuously learning and growing.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="section-head"><div class="eyebrow">What I work with</div><h2>Technical skills</h2><p>Tools and technologies listed in my resume.</p></div>
+      <div class="grid">
+        <div class="card"><h3>Programming languages</h3><div class="tags"><span class="tag">Python</span><span class="tag">Java</span><span class="tag">SQL</span><span class="tag">Dart</span><span class="tag">C</span></div></div>
+        <div class="card"><h3>Framework</h3><div class="tags"><span class="tag">Flutter</span></div></div>
+        <div class="card"><h3>Soft skills</h3><div class="tags"><span class="tag">Critical Thinking</span><span class="tag">Creativity</span></div></div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-head"><div class="eyebrow">Selected work</div><h2>Projects</h2></div>
+      <div class="card">
+        <div class="date">APPLICATION DEVELOPMENT</div>
+        <h3>Food Ordering App</h3>
+        <p>Developed a food ordering application that allows users to browse menu items and place orders.</p>
+        <div class="tags"><span class="tag">Application</span><span class="tag">Flutter listed in skills</span></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="section-head"><div class="eyebrow">Learning by doing</div><h2>Experience &amp; education</h2></div>
+      <div class="timeline">
+        <div class="card">
+          <div class="date">15 DAYS</div><h3>Software Intern · Profina Software Technologies</h3>
+          <p>Completed a 15-day internship, gaining practical exposure to software development workflows and real-world project practices.</p>
+        </div>
+        <div class="card">
+          <div class="date">2028 · IN PROGRESS</div><h3>B.Tech – Artificial Intelligence &amp; Data Science</h3>
+          <p>Velalar College of Engineering and Technology (VCET) · CGPA: 6.5</p>
+        </div>
+        <div class="card">
+          <div class="date">2024</div><h3>Higher Secondary (12th)</h3><p>Kongunadu Matric Hr Sec School</p>
+        </div>
+        <div class="card">
+          <div class="date">2022</div><h3>Secondary (10th)</h3><p>Kongunadu Matric Hr Sec School</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <div class="section-head"><div class="eyebrow">Continuous learning</div><h2>Certification</h2></div>
+      <div class="card"><h3>NPTEL</h3><p>Successfully completed NPTEL course(s).</p></div>
+    </section>
+
+    <section id="contact">
+      <div class="contact">
+        <div><div class="eyebrow">Let's connect</div><h2>Have an opportunity or idea?</h2><p>Feel free to reach out.</p></div>
+        <div class="actions">
+          <a class="btn primary" href="mailto:sudharsansudharsan71114@gmail.com">Send an email</a>
+          <a class="btn secondary" href="tel:+919489259713">Call me</a>
+        </div>
+      </div>
+      <p style="color:var(--muted);margin-top:18px">Email: <a href="mailto:sudharsansudharsan71114@gmail.com">sudharsansudharsan71114@gmail.com</a> · Phone: <a href="tel:+919489259713">+91 94892 59713</a></p>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap">© 2026 Sudharsan MP · Portfolio</div></footer>
+</body>
+</html>
